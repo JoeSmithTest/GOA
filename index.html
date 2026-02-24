@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guardians of Atlantis Initiative Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Guardians of Atlantis Initiative Tracker</h1>
+    <div class="container">
+        <!-- Private Section -->
+        <div class="private-section">
+            <h2>Your Player Info</h2>
+            <label>Choose Player Slot:
+                <select id="playerSlot"></select>
+            </label>
+            <label>Name: <input type="text" id="playerName"></label>
+            <label>Team:
+                <select id="playerTeam">
+                    <option value="red">Red</option>
+                    <option value="blue">Blue</option>
+                </select>
+            </label>
+            <label>Level: <input type="number" id="playerLevel" min="1"></label>
+            <p class="level-info">To level up to the next level, it will cost the amount of your current level. E.g. Cost 3 coins to go from level 3 to 4.</p>
+            <label>Initiative Booster: <input type="number" id="playerBooster" min="0"></label>
+            <label>Current Card Initiative: <input type="number" id="playerCard" min="0"></label>
+            <button id="readyButton">Ready</button>
+            <p id="privateMessage"></p>
+        </div>
+
+        <!-- Public Section -->
+        <div class="public-section">
+            <h2>Public Turn Order</h2>
+            <div class="coin-container">
+                <span id="coinIcon">🪙</span> <span id="coinText"></span>
+                <p id="coinHistory"></p>
+            </div>
+            <ul id="turnOrderList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
